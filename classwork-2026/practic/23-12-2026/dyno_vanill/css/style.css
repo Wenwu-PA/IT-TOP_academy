@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #fff8e9;
+    color: #233e42;
+    font: 16px monospace;
+}
+
+main {
+    width: min(92%, 640px);
+    text-align: center;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+h1 {
+    font-size: clamp(20px, 5vw, 30px);
+}
+
+canvas {
+    display: block;
+    background: #bde9ef;
+    outline: 3px solid #233e42;
+    image-rendering: pixelated;
+    cursor: pointer;
+    touch-action: manipulation;
+}
